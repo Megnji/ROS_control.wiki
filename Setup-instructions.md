@@ -9,7 +9,7 @@ mkdir -p /rosws/src
 cd /rosws/src
 source /opt/ros/indigo/setup.bash
 catkin_init_workspace
-git clone https://github.com/Mitchell1994/SOFTENG306T7
+git clone https://github.com/Megnji/ROS_control.git
 cd ..
 catkin_make
 source devel/setup.bash
