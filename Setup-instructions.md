@@ -49,6 +49,8 @@ Terminal Commands:
 cd ~/rosws/src/SOFTENG306T7
 ./startBots.sh
 ```
+### Running on the pioneer robot(password:robot_3c3)
+```scp -r robot@172.22.0.xx:~/catkin_ws```
 
 ### Running the Google Unit Tests
 
