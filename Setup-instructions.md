@@ -5,8 +5,8 @@ This page contains instructions on how to set-up the ROS workspace and add the r
 Terminal Commands:
 ```bash
 cd ~
-mkdir -p /rosws/src
-cd /rosws/src
+mkdir -p rosws/src
+cd rosws/src
 source /opt/ros/indigo/setup.bash
 catkin_init_workspace
 git clone https://github.com/Megnji/ROS_control.git
