@@ -14,6 +14,7 @@ cd ..
 catkin_make
 source devel/setup.bash
 catkin_make
+roslaunch robot_driver launchStageLaser.launch
 ```
 
 ### Running a Node in Stage
